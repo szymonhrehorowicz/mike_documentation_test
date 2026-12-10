@@ -1,0 +1,9 @@
+site_name: My project
+site_url: https://docs.example.com/
+
+theme:
+  name: material
+
+extra:
+  version:
+    provider: mike
